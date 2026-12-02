@@ -11,7 +11,7 @@
 # OpenCode upgrade — verify with `ldd` on the binaries), add a COPY here.
 FROM ghcr.io/joryirving/opencode:2.4.3@sha256:385588c9a16f05eab13b6845a5d2687d544bbd360dd919afe819478925e4436c AS opencode
 
-FROM ghcr.io/skyhook-io/radar:1.22.1@sha256:eb514b35381c6a6d4edbd3da3619431cd4e76fdbd3d8e1f2b8ef3f4e50f12fc2 AS radar
+FROM ghcr.io/skyhook-io/radar:1.22.2@sha256:8415e14c1ffc10882f10a520f1516081f9ba6b865911e82f6c692cdb4734f1e7 AS radar
 
 FROM radar
 
