@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=github-releases depName=skyhook-io/radar
-  default = "1.23.1"
+  default = "1.24.0"
 }
 
 variable "SOURCE" {
