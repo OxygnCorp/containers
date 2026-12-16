@@ -3,7 +3,7 @@ experimental = true
 
 [tools]
 actionlint = "1.7.12"
-gh = "2.107.0"
+gh = "2.108.0"
 "github:immanuwell/dockerfile-roast" = "1.9.0"
 go = "1.27.5"
 jq = "1.8.2"
