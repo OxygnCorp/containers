@@ -9,7 +9,7 @@
 # need, extracted from the Alpine-based upstream OpenCode image built by
 # @joryirving. If a new musl dependency shows up at runtime (e.g. after an
 # OpenCode upgrade — verify with `ldd` on the binaries), add a COPY here.
-FROM ghcr.io/joryirving/opencode:2.6.4@sha256:30a84259eab0f7afde8fb4ae7fc48e60ad9a8acfbc4a00bed00a49b80cc9fd7d AS opencode
+FROM ghcr.io/joryirving/opencode:2.6.5@sha256:f03266210874a26b8cb08b37b67d15a8174797c79db3d4f003cd607bc0de1976 AS opencode
 
 FROM ghcr.io/skyhook-io/radar:1.24.1@sha256:227a3d659bf2fd3b50553eadb3052d6f809640566554a293fe4c6b5d0f7d5ef2 AS radar
 
